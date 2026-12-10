@@ -1,0 +1,5 @@
+model,best_epoch,validation_auc,validation_logloss
+Seed 2025,5,0.7970,0.4048
+Seed 2026,4,0.7975,0.4032
+Seed 2027,4,0.7971,0.4032
+Ensemble (mean),,0.8052,0.3967

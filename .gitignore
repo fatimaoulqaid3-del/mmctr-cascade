@@ -1,0 +1,28 @@
+# Dataset files (download separately; do not commit)
+*.parquet
+MicroLens_1M_x2/
+
+# Generated embeddings, checkpoints and predictions
+*.npy
+*.pt
+*.pth
+prediction.csv
+prediction.zip
+*.zip
+
+# Notebook checkpoints and Python environments
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Presentation files
+*.pptx

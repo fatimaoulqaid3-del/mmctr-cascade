@@ -1,0 +1,9 @@
+# Core libraries used by notebooks/mmctr_cascade.ipynb
+numpy
+pandas
+pyarrow
+scikit-learn
+torch
+ipython
+jupyter
+modelscope
